@@ -139,7 +139,7 @@ travel-agent/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/travel-agent.git
+git clone https://github.com/miliufo/ai-multi-agent-travel-planner.git
 cd travel-agent
 ```
 
